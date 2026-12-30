@@ -1913,9 +1913,9 @@ tabtab@^2.2.2:
     object-assign "^4.1.0"
 
 tar@^7.0.0, tar@^8.0.0:
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.4.tgz#47fde3568fda29b96a153d6a82a1f2c9a112a553"
-  integrity sha512-ECla8hXoVFtWxeDk4vZe7841EcAwLBP+W6YqKHZ95O+GEiyw5xI94UF6fKe4jTg+fa+njyf2iaBLtpn3zzPx/g==
+  version "8.2.3"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.2.3.tgz#54d6fde0312d65bab87a56acc68620af89559e4d"
+  integrity sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==
 
 text-table@^0.2.0:
   version "0.2.0"
